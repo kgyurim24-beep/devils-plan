@@ -1,4 +1,4 @@
-const asset = name => `assets/${name}.webp`;
+const asset = name => `${name}.webp`;
 const icons = {
   home:'<path d="m3 10 9-7 9 7v11h-6v-7H9v7H3z"/>',
   grid:'<rect x="3" y="3" width="7" height="7" rx=".6"/><rect x="14" y="3" width="7" height="7" rx=".6"/><rect x="3" y="14" width="7" height="7" rx=".6"/><rect x="14" y="14" width="7" height="7" rx=".6"/>',
